@@ -167,6 +167,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/anubhavmaurya22/leetcode-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0069-sqrtx](https://github.com/anubhavmaurya22/leetcode-/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/anubhavmaurya22/leetcode-/tree/master/0074-search-a-2d-matrix) |
+| [1201-ugly-number-iii](https://github.com/anubhavmaurya22/leetcode-/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anubhavmaurya22/leetcode-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/anubhavmaurya22/leetcode-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/anubhavmaurya22/leetcode-/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -210,6 +211,7 @@
 | [0069-sqrtx](https://github.com/anubhavmaurya22/leetcode-/tree/master/0069-sqrtx) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anubhavmaurya22/leetcode-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/anubhavmaurya22/leetcode-/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/anubhavmaurya22/leetcode-/tree/master/1201-ugly-number-iii) |
 | [1492-the-kth-factor-of-n](https://github.com/anubhavmaurya22/leetcode-/tree/master/1492-the-kth-factor-of-n) |
 | [1510-stone-game-iv](https://github.com/anubhavmaurya22/leetcode-/tree/master/1510-stone-game-iv) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/anubhavmaurya22/leetcode-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -429,6 +431,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/anubhavmaurya22/leetcode-/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/anubhavmaurya22/leetcode-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/anubhavmaurya22/leetcode-/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Segment Tree
@@ -475,6 +478,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/anubhavmaurya22/leetcode-/tree/master/1201-ugly-number-iii) |
 | [1492-the-kth-factor-of-n](https://github.com/anubhavmaurya22/leetcode-/tree/master/1492-the-kth-factor-of-n) |
 ## Prime Factorization
 |  |
@@ -492,4 +496,20 @@
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/anubhavmaurya22/leetcode-/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/anubhavmaurya22/leetcode-/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/anubhavmaurya22/leetcode-/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/anubhavmaurya22/leetcode-/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/anubhavmaurya22/leetcode-/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
